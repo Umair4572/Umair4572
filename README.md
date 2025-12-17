@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Mohammad Umair
+# 👋 Hi, I'm Muhammad Umair Maalik
 
-🎓 **MSc Big Data Analytics** — University of Sheffield, UK
+🎓 **MSc Big Data Analytics** — SHEFFIELD HALLAM UNIVERSITY, UK
 📊 **Data Scientist | Machine Learning | Credit Risk Analytics**
 💻 Python • SQL • ML/DL • Cloud • GPU-Accelerated Models
 
@@ -8,7 +8,7 @@
 
 ## 🚀 About Me
 
-I am a **Big Data Analytics graduate from the University of Sheffield (UK)** with strong hands-on experience in **machine learning, ensemble modeling, and large-scale financial data analysis**.
+I am a **Big Data Analytics graduate from the SHEFFIELD HALLAM UNIVERSITY (UK)** with strong hands-on experience in **machine learning, ensemble modeling, and large-scale financial data analysis**.
 
 My academic and practical work focuses on **credit risk modeling, predictive analytics, and production-ready ML pipelines**, with particular interest in **financial services, risk analytics, and AI-driven decision systems**.
 
